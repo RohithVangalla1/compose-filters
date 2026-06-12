@@ -1,0 +1,34 @@
+{
+  "name": "@rvangall/compose-filters",
+  "version": "1.0.0",
+  "description": "Universal filter composition utility for MongoDB/CMS query builders. Normalize filter definitions with inputTypes, defaults, and null choices.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "filters",
+    "mongodb",
+    "query-builder",
+    "cms",
+    "apostrophe",
+    "strapi",
+    "keystone",
+    "compose",
+    "filter-composition",
+    "database-queries"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/compose-filters.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/compose-filters/issues"
+  },
+  "homepage": "https://github.com/yourusername/compose-filters#readme",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
